@@ -1,12 +1,14 @@
 #Steps for Getting Hadoop Up and Running on VitualBox
 First we need to download the following applications and jar files.
-1- Download VirtualBox from Oracle (https://www.virtualbox.org/wiki/Downloads) 2- Download Appliances(Sandbox) for the VirtualBox from Horton Works (http://hortonworks.com/hdp/downloads/)
+1. Download VirtualBox from Oracle (https://www.virtualbox.org/wiki/Downloads)
+2. Download Appliances(Sandbox) for the VirtualBox from Horton Works (http://hortonworks.com/hdp/downloads/)
 Download the one that says for VirtualBox.
-3- Download Hadoop Version 2.6.0 from Apache using this link (http://mirror.symnds.com/software/Apache/hadoop/common/hadoop-2.6.0/) The version needs to be the same with the one available inside horton.
+3. Download Hadoop Version 2.6.0 from Apache using this link (http://mirror.symnds.com/software/Apache/hadoop/common/hadoop-2.6.0/) 
+The version needs to be the same with the one available inside horton.
 The version of the Hadoop inside the Horton can be checked by running this command on the linux inside the virtualBox.
 > hadoop version
-Or from
-4- Make sure these jar files are available inside the hadoop folder you downloaded.
+
+4. Make sure these jar files are available inside the hadoop folder you downloaded.
 ￼￼￼￼a. hadoop-common-*.jar
 ￼b. hadoop-mapreduce-client-core-*.jar
 ￼c. hadoop-mapreduce-client-jobclient-*.jar
