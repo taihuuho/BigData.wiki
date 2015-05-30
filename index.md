@@ -1,60 +1,79 @@
 #Steps for Getting Hadoop Up and Running on VitualBox
+
 First we need to download the following applications and jar files.
+
 1. Download VirtualBox from Oracle (https://www.virtualbox.org/wiki/Downloads)
-2. Download Appliances(Sandbox) for the VirtualBox from Horton Works (http://hortonworks.com/hdp/downloads/)
+2. Download Appliances(Sandbox) for the VirtualBox from Horton Works (http://hortonworks.com/hdp/downloads/).
 Download the one that says for VirtualBox.
 3. Download Hadoop Version 2.6.0 from Apache using this link (http://mirror.symnds.com/software/Apache/hadoop/common/hadoop-2.6.0/) 
-The version needs to be the same with the one available inside horton.
+The version needs to be the same with the one available inside Hortonworks.
 The version of the Hadoop inside the Horton can be checked by running this command on the linux inside the virtualBox.
 > hadoop version
 
-4. Make sure these jar files are available inside the hadoop folder you downloaded.
-￼￼￼￼a. hadoop-common-*.jar
-￼b. hadoop-mapreduce-client-core-*.jar
-￼c. hadoop-mapreduce-client-jobclient-*.jar
-￼d. commons-logging-1.1.3.jar
-￼e. commons-configuaration-1.6.jar
-￼f. guava-11.0.2.jar
-￼g. hadoop-hdfs-2.6.0.jar
-￼h. hadoop-hdfs-nfs-2.6.0.jar
-￼i. commons-collection-3.2.1.jar
-￼j. commons-cli-1.2.jar
+4. Make sure these jar files are available inside the Hadoop folder you downloaded.
+
+￼￼￼￼hadoop-common-*.jar
+
+￼* hadoop-mapreduce-client-core-*.jar
+
+￼* hadoop-mapreduce-client-jobclient-*.jar
+
+￼* commons-logging-1.1.3.jar
+￼* commons-configuaration-1.6.jar
+￼* guava-11.0.2.jar
+￼* hadoop-hdfs-2.6.0.jar
+￼* hadoop-hdfs-nfs-2.6.0.jar
+￼* commons-collection-3.2.1.jar
+￼* commons-cli-1.2.jar
 ￼
-Using Maven Project and POM
+
+##Using Maven Project and POM
+
 You should be connected to the Internet for the maven to download dependencies.
+
 This is a second way to get all the necessary jar files imported automatically. Here you only need to define the artifacts in the pom.xml.
+
 1. First create an ordinary java project.Add all the necessary MapReduce classes.
 2. Right Click on the project and > configure > convert to maven project
 3. Open the pom file with text editor, and you will see something like this. At the bottom
 add dependencies for the hadoop depending on the version you want.
-4. Save it and it will fetch all the necessary ja
+4. Save it and it will fetch all the necessary jar.
+
 ￼
-Installation Steps for VirtualBox and the Appliance
-1- InstalltheVirtualBoxyoudownloadedfromoracle.
-￼2- FromtheFilemenuoftheVirtualBoxselect“importAppliance”andprovidethepathfor the Appliance(Sandbox).
-￼3- Onceitisinstalledbeforepoweringiton,orbeforeinstallingandstartimporting,wecan change the parameters for memory, storage, shared folder, cd....etc
+##Installation Steps for VirtualBox and the Appliance
+
+1. Install the Virtual Box you downloaded from Oracle.
+2. From the File menu of the Virtual Box select “import Appliance” and provide the path for the Appliance(Sandbox).
+3. Once it is installed before powering it on,or before installing and start importing, we can change the parameters for memory, storage, shared folder, cd....etc
 ￼
-Eclipse Set up
+
+##Eclipse Set up
 Creating a Map Reduce project on Eclipse
-1- Create a new project on Eclipse and name it “MyFirstMapReduce”.
-2- Next right click on the project you just created and select properties. On the „Libraries‟ tab
+
+1. Create a new project on Eclipse and name it “MyFirstMapReduce”.
+2. Next right click on the project you just created and select properties. On the „Libraries‟ tab
 select „Add External Jars‟. Then add the 10 jar files you have already downloaded. The jar files may be less or more depending on the needs of your program).
-3- Then create a Mapper Class let‟s say “CustomerHistoryMapper” 4- Now create a Reducer Class “CustomerHistoryReducer”
-5- This is a driver class, “CustomerHistoryApplication”
-6- And may be a “CustomerHistoryPartitioner” class
-7- Now we need to check the java version inside the horton Sandbox. Run the following command from the linux in the Horton.
- Java -version
+3. Then create a Mapper Class let‟s say “CustomerHistoryMapper” 
+4. Now create a Reducer Class “CustomerHistoryReducer”
+5. This is a driver class, “CustomerHistoryApplication”
+6. And may be a “CustomerHistoryPartitioner” class
+7. Now we need to check the java version inside the horton Sandbox. Run the following command from the linux in the Horton.
+> Java -version
+
 As I have java version “1.7” I will set up my compiler compliance level to 1.7. This can be done by right-clicking on the project in eclipse > properties
 On the left side select “java compiler”, then choose 1.7
 ￼
 ￼
-Shared Folder Configuration
-In order to access files and jars available on our system from inside the virtual machine, we need to setup the shared folder in the virtualbox.
+#Shared Folder Configuration
+In order to access files and jars available on our system from inside the virtual machine, we need to setup the shared folder in the Virtual Box.
+
 Put all the necessary jar files you might need from the inside of the virtual machine in this folder.
 Next, while the virtual machine(“MyFirstHadoop”) is powered off, go to settings > shared folder
 ￼Using the folder icon on the right edge add any folder (let’s say a folder named “sharedFolder” is available on your desktop). Select “auto mount ” from the check boxes.
+
 Creating a Runnable Jar File
-Now the project is ready to be archived as jar. The steps for this are: 1- Rightclickontheprojectthen“Export”
+
+Now the project is ready to be archived as jar. The steps for this are: 1- Right click on the project then “Export”
 ￼
 2- Select“Java”,expanditnowselect“RunnableJar”
 ￼
