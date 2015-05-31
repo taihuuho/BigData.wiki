@@ -32,7 +32,6 @@ The version of the Hadoop inside the Horton can be checked by running this comma
 
 `￼commons-cli-1.2.jar`
 ￼
-
 ##Using Maven Project and POM
 
 You should be connected to the Internet for the maven to download dependencies.
@@ -45,7 +44,6 @@ This is a second way to get all the necessary jar files imported automatically. 
 add dependencies for the hadoop depending on the version you want.
 4. Save it and it will fetch all the necessary jar.
 
-￼
 ##Installation Steps for VirtualBox and the Appliance
 
 1. Install the Virtual Box you downloaded from Oracle.
