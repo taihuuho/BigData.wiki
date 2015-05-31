@@ -125,25 +125,38 @@ We can check all permission are granted using
 > ls -l (all the 3 permissions should be -rwxrwxrwx)
 
 #Setting up the Hadoop and Input files from the Web
+
 1. Use this link to access Horton from the browser ( http://127.0.0.1:8000/ )
-￼￼2. LoginashueusingpasswordHadoop
+
+￼￼2. Login as hue using password Hadoop
 ￼
-3. GotoFileBrowserandselecttheNewbuttonandthenDirectory.Createa directory with a name InputFiles.
-￼4. Openthisnewlycreateddirectoryandcreatenewfilesliketest1.txtandtest2.txt
+3. Go to File Browser and select the New button and then Directory.Create a directory with a name InputFiles.
+
+￼4. Open this newly created directory and create new files like test1.txt and test2.txt
 ￼
-5. AddsometexttothesefilesusingtheEditFilemenuontherighthandsideand save the changes.
+5. Add some text to these files using the Edit File menu on the right hand side and save the changes.
 
 ￼We don‟t need to create an output file and directory; they will be automatically created when we run our program later from the Horton sandbox.
 
 #Running the JAR from the virtual machine
+
 Now let‟s go back to the virtual machine. We left it after granting all rwx permissions for the counter.jar file inside the “hue” user.
+
 Now the final command for running the MapReduce program is the following: We are on this directory /usr/lib/hue
+
 We can check this using “pwd” (print working directory) command.
- hadoop jar counter.jar /user/hue/InputFiles /user/hue/OutputFiles
-Remember, the InputFiles directory you created earlier is given as an input to this command and the output will be created automatically.These two paths are differnt “/usr/lib/hue” “/user/hue/InputFiles”. The first one on the linux in the virtualbox, the second one while accessing Horton from browser.
-Monitoring Progress and Output from the Web
+
+> hadoop jar counter.jar /user/hue/InputFiles /user/hue/OutputFiles
+
+Remember, the InputFiles directory you created earlier is given as an input to this command and the output will be created automatically.
+These two paths are differnt “/usr/lib/hue” “/user/hue/InputFiles”. The first one on the linux in the virtualbox, the second one while accessing Horton from browser.
+
+#Monitoring Progress and Output from the Web
+
 We can see the status of the running jobs from the browser.
+
 Go to Job Browser and see the progress.
+
 Once the Jobs are completed the output can be checked from the output folder we provided while running the “hadoop jar” command; Go to File Browser and open this path /user/hue/OutputFiles
 Checking Output of the MapReduce Jobs
 ￼￼
@@ -151,22 +164,29 @@ We can also access the Horton Sandbox remotely using SSH. To do this download Pu
 Use Host Name – localhost User Name – root
 Port – 2222 password – hadoop
 ￼
-Writing a Batch file or Script
+#Writing a Batch file or Script
+
 Also you can write a batch or a script for keeping all the command in one file and executing them together instead of writing them every time.
+
 The steps are as follows
-1 – Go to the Horton Sandbox command line 2 – Change to a root user using
- su – root
-3 – Create a file lets mybatch
- vi mybatch
-4 – Add a list of commands that you have used earlier. For example #!/bin/bash
-echo "---------------------------------------------------"
-echo "Now Executing MapReduce Job with Pairs Approach...."
-echo "---------------------------------------------------"
-cp /media/sf_shared/pairs.jar /usr/lib/hue/
-chmod 777 /usr/lib/hue/pairs.jar
-hadoop jar pairs.jar /user/hue/inputData /user/hue/outputPairs echo "---------------------------------------------------"
-echo "Completed Paris Execution!!!"
-echo "---------------------------------------------------"
-5- Now save this file and change it’s mode to executable.  chmod 777 mybatch
-6- Now run it as follows  ./mybatch
+1. Go to the Horton Sandbox command line 
+2. Change to a root user using
+   >su – root
+3. Create a file lets mybatch
+   >vi mybatch
+4. Add a list of commands that you have used earlier. For example #!/bin/bash
+
+`echo "---------------------------------------------------"`
+`echo "Now Executing MapReduce Job with Pairs Approach...."`
+`echo "---------------------------------------------------"`
+`cp /media/sf_shared/pairs.jar /usr/lib/hue/`
+`chmod 777 /usr/lib/hue/pairs.jar`
+`hadoop jar pairs.jar /user/hue/inputData /user/hue/outputPairs echo "---------------------------------------------------"`
+`echo "Completed Paris Execution!!!"`
+`echo "---------------------------------------------------"`
+
+5. Now save this file and change it’s mode to executable.  chmod 777 mybatch
+6. Now run it as follows 
+   >./mybatch
+
 NB. The paths in the batch file should match with your actual paths and all the jar files should be available in the shared folder we created earlier.
