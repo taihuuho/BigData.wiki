@@ -98,17 +98,17 @@ Now the jar named “counter.jar” is created inside the “sharedFolder” fol
 1. Power on the virtual machine. Login using “root” and “hadoop” as username and password respectively.
 2. Run this command to verify if the shared folder and its contents are accessible.
 
->cd /media/
+    >cd /media/
 
 Now list the files in this directory
 
->ls
+    >ls
 
 If you can see “sh_sharedFolder” from the list displayed you are good to go. Make
 sure the jar file is inside the folder by going in to the directory and listing the files.
 
->cd /sh_sharedFolder/
->ls
+    >cd /sh_sharedFolder/
+    >ls
 
 Now the “counter.jar” file should be listed.
 
@@ -116,17 +116,17 @@ Now the “counter.jar” file should be listed.
 
 4. Now change to “hue” user using this command
 ￼
->su–hue
+    >su–hue
 
 5. Changingthemodeofthejarfilewejustcopiedtothehueuserwillbethenextstep.
 Currently we are “hue” user. Give rwx permissions using 777
 So do:
 
-> sudo chmod 777 counter.jar
+    >sudo chmod 777 counter.jar
 
 We can check all permission are granted using
 
-> ls -l (all the 3 permissions should be -rwxrwxrwx)
+    >ls -l (all the 3 permissions should be -rwxrwxrwx)
 
 #Setting up the Hadoop and Input files from the Web
 
