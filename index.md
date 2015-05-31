@@ -70,21 +70,26 @@ In order to access files and jars available on our system from inside the virtua
 Put all the necessary jar files you might need from the inside of the virtual machine in this folder.
 
 Next, while the virtual machine(“MyFirstHadoop”) is powered off, go to settings > shared folder
-￼Using the folder icon on the right edge add any folder (let’s say a folder named “sharedFolder” is available on your desktop). Select “auto mount ” from the check boxes.
-
-Creating a Runnable Jar File
-
-Now the project is ready to be archived as jar. The steps for this are: 1- Right click on the project then “Export”
 ￼
-2- Select“Java”,expanditnowselect“RunnableJar”
+Using the folder icon on the right edge add any folder (let’s say a folder named “sharedFolder” is available on your desktop). Select “auto mount ” from the check boxes.
+
+# Creating a Runnable Jar File
+
+Now the project is ready to be archived as jar. The steps for this are: 
+
+1. Right click on the project then “Export”
 ￼
-3- InLaunchConfigurationsselecttheprojectname“MyFirstMapReduce”
-4- Provideadestination.Heremakethedestinationtobeonthesharedfolderyoucreated
+2. Select“Java”,expand it now select“Runnable Jar”
+￼
+3. In Launch Configurations select the project name“MyFirstMapReduce”
+4. Provide a destination. Here make the destination to be on the shared folder you created
 earlier and give it some name let‟s say “counter”.
-5- Select“ExtractrequiredlibrariesintogeneratedJAR”.ThenFinish.(Ignoreany
+5. Select“Extract required libraries into generated JAR”.Then Finish.(Ignoreany
 warnings that may show up during the jar creation).
+
 Now the jar named “counter.jar” is created inside the “sharedFolder” folder. Check to confirm!
-Verify Shared Folder Access from Sandbox
+
+#Verify Shared Folder Access from Sandbox
 1- Poweronthevirtualmachine.Loginusing“root”and“hadoop”asusernameand password respectively.
 2- Runthiscommandtoverifyifthesharedfolderanditscontentsareaccessible.
  cd /media/
