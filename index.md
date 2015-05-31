@@ -181,21 +181,20 @@ The steps are as follows
 
 4. Add a list of commands that you have used earlier. For example #!/bin/bash
 
-`echo "---------------------------------------------------"`
+   > echo "---------------------------------------------------"
+     echo "Now Executing MapReduce Job with Pairs Approach...."
 
-`echo "Now Executing MapReduce Job with Pairs Approach...."`
+echo "---------------------------------------------------"
 
-`echo "---------------------------------------------------"`
+cp /media/sf_shared/pairs.jar /usr/lib/hue/
 
-`cp /media/sf_shared/pairs.jar /usr/lib/hue/`
+chmod 777 /usr/lib/hue/pairs.jar
 
-`chmod 777 /usr/lib/hue/pairs.jar`
+hadoop jar pairs.jar /user/hue/inputData /user/hue/outputPairs echo "---------------------------------------------------"
 
-`hadoop jar pairs.jar /user/hue/inputData /user/hue/outputPairs echo "---------------------------------------------------"`
+echo "Completed Paris Execution!!!"
 
-`echo "Completed Paris Execution!!!"`
-
-`echo "---------------------------------------------------"`
+echo "---------------------------------------------------"
 
 5. Now save this file and change it’s mode to executable. 
 
