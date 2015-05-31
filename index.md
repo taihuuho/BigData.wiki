@@ -185,8 +185,10 @@ The steps are as follows
 `echo "Completed Paris Execution!!!"`
 `echo "---------------------------------------------------"`
 
-5. Now save this file and change it’s mode to executable.  chmod 777 mybatch
+5. Now save this file and change it’s mode to executable. 
+>chmod 777 mybatch
 6. Now run it as follows 
-   >./mybatch
+   
+>./mybatch
 
 NB. The paths in the batch file should match with your actual paths and all the jar files should be available in the shared folder we created earlier.
