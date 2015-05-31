@@ -14,21 +14,21 @@ The version of the Hadoop inside the Horton can be checked by running this comma
 
 > ￼￼￼￼`hadoop-common-*.jar`
 
-￼> `hadoop-mapreduce-client-core-*.jar`
+￼`hadoop-mapreduce-client-core-*.jar`
 
-￼> hadoop-mapreduce-client-jobclient-*.jar
+`hadoop-mapreduce-client-jobclient-*.jar`
 
-￼> commons-logging-1.1.3.jar
+`￼commons-logging-1.1.3.jar`
 
-￼> commons-configuaration-1.6.jar
-￼
-> guava-11.0.2.jar
-￼
-> hadoop-hdfs-2.6.0.jar
-￼
-> hadoop-hdfs-nfs-2.6.0.jar
-￼> commons-collection-3.2.1.jar
-￼> commons-cli-1.2.jar
+`￼commons-configuaration-1.6.jar`
+`￼`
+`guava-11.0.2.jar`
+`￼`
+`hadoop-hdfs-2.6.0.jar`
+`￼`
+`hadoop-hdfs-nfs-2.6.0.jar`
+`commons-collection-3.2.1.jar`
+`￼commons-cli-1.2.jar`
 ￼
 
 ##Using Maven Project and POM
