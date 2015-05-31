@@ -137,7 +137,7 @@ Now the jar named “counter.jar” is created inside the “sharedFolder” fol
 ￼
 3. Go to File Browser and select the New button and then Directory.Create a directory with a name InputFiles.
 
-￼4. Open this newly created directory and create new files like test1.txt and test2.txt
+4. Open this newly created directory and create new files like test1.txt and test2.txt
 
 5. Add some text to these files using the Edit File menu on the right hand side and save the changes.
 
