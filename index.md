@@ -86,8 +86,10 @@ Now the project is ready to be archived as jar. The steps for this are:
 2. Select“Java”,expand it now select“Runnable Jar”
 ￼
 3. In Launch Configurations select the project name“MyFirstMapReduce”
+
 4. Provide a destination. Here make the destination to be on the shared folder you created
 earlier and give it some name let‟s say “counter”.
+
 5. Select“Extract required libraries into generated JAR”.Then Finish.(Ignoreany
 warnings that may show up during the jar creation).
 
@@ -133,7 +135,9 @@ Now the jar named “counter.jar” is created inside the “sharedFolder” fol
 
 2. Login as hue using password Hadoop
 ￼
-3. Go to File Browser and select the New button and then Directory.Create a directory with a name InputFiles.￼4. Open this newly created directory and create new files like test1.txt and test2.txt
+3. Go to File Browser and select the New button and then Directory.Create a directory with a name InputFiles.
+
+￼4. Open this newly created directory and create new files like test1.txt and test2.txt
 
 5. Add some text to these files using the Edit File menu on the right hand side and save the changes.
 
