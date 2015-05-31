@@ -100,17 +100,17 @@ Now the jar named “counter.jar” is created inside the “sharedFolder” fol
 
     >cd /media/
 
-Now list the files in this directory
+    Now list the files in this directory
 
     >ls
 
-If you can see “sh_sharedFolder” from the list displayed you are good to go. Make
-sure the jar file is inside the folder by going in to the directory and listing the files.
+    If you can see “sh_sharedFolder” from the list displayed you are good to go. Make
+    sure the jar file is inside the folder by going in to the directory and listing the files.
 
     >cd /sh_sharedFolder/
     >ls
 
-Now the “counter.jar” file should be listed.
+    Now the “counter.jar” file should be listed.
 
 3. Copy this jar file to the hue user's directory.  cp counter.jar /usr/lib/hue/
 
@@ -119,12 +119,12 @@ Now the “counter.jar” file should be listed.
     >su–hue
 
 5. Changingthemodeofthejarfilewejustcopiedtothehueuserwillbethenextstep.
-Currently we are “hue” user. Give rwx permissions using 777
-So do:
+    Currently we are “hue” user. Give rwx permissions using 777
+    So do:
 
     >sudo chmod 777 counter.jar
 
-We can check all permission are granted using
+    We can check all permission are granted using
 
     >ls -l (all the 3 permissions should be -rwxrwxrwx)
 
