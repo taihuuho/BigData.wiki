@@ -170,6 +170,7 @@ Also you can write a batch or a script for keeping all the command in one file a
 
 The steps are as follows
 1. Go to the Horton Sandbox command line 
+
 2. Change to a root user using
 
    >su – root
@@ -198,10 +199,10 @@ The steps are as follows
 
 5. Now save this file and change it’s mode to executable. 
 
-`chmod 777 mybatch`
+    > chmod 777 mybatch
 
 6. Now run it as follows 
    
-`./mybatch`
+    > ./mybatch
 
 NB. The paths in the batch file should match with your actual paths and all the jar files should be available in the shared folder we created earlier.
