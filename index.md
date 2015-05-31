@@ -183,18 +183,12 @@ The steps are as follows
 
    > echo "---------------------------------------------------"
      echo "Now Executing MapReduce Job with Pairs Approach...."
-
-echo "---------------------------------------------------"
-
-cp /media/sf_shared/pairs.jar /usr/lib/hue/
-
-chmod 777 /usr/lib/hue/pairs.jar
-
-hadoop jar pairs.jar /user/hue/inputData /user/hue/outputPairs echo "---------------------------------------------------"
-
-echo "Completed Paris Execution!!!"
-
-echo "---------------------------------------------------"
+     echo "---------------------------------------------------"
+     cp /media/sf_shared/pairs.jar /usr/lib/hue/
+     chmod 777 /usr/lib/hue/pairs.jar
+     hadoop jar pairs.jar /user/hue/inputData /user/hue/outputPairs echo "---------------------------------------------------"
+     echo "Completed Paris Execution!!!"
+     echo "---------------------------------------------------"
 
 5. Now save this file and change it’s mode to executable. 
 
