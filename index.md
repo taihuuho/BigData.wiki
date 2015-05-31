@@ -129,10 +129,9 @@ Now the jar named “counter.jar” is created inside the “sharedFolder” fol
     >ls -l (all the 3 permissions should be -rwxrwxrwx)
 
 #Setting up the Hadoop and Input files from the Web
-
 1. Use this link to access Horton from the browser ( http://127.0.0.1:8000/ )
 
-￼￼2. Login as hue using password Hadoop
+2. Login as hue using password Hadoop
 ￼
 3. Go to File Browser and select the New button and then Directory.Create a directory with a name InputFiles.
 
