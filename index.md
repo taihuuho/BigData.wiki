@@ -90,36 +90,52 @@ warnings that may show up during the jar creation).
 Now the jar named “counter.jar” is created inside the “sharedFolder” folder. Check to confirm!
 
 #Verify Shared Folder Access from Sandbox
-1- Poweronthevirtualmachine.Loginusing“root”and“hadoop”asusernameand password respectively.
-2- Runthiscommandtoverifyifthesharedfolderanditscontentsareaccessible.
- cd /media/
+
+1. Power on the virtual machine. Login using “root” and “hadoop” as username and password respectively.
+2. Run this command to verify if the shared folder and its contents are accessible.
+
+>cd /media/
+
 Now list the files in this directory
- ls
+
+>ls
+
 If you can see “sh_sharedFolder” from the list displayed you are good to go. Make
 sure the jar file is inside the folder by going in to the directory and listing the files.
- cd /sh_sharedFolder/
- ls
+
+>cd /sh_sharedFolder/
+>ls
+
 Now the “counter.jar” file should be listed.
-3- Copythisjarfiletothehueuser‟sdirectory.  cp counter.jar /usr/lib/hue/
-4- Nowchangeto“hue”userusingthiscommand
+
+3. Copy this jar file to the hue user's directory.  cp counter.jar /usr/lib/hue/
+
+4. Now change to “hue” user using this command
 ￼
- su–hue
-5- Changingthemodeofthejarfilewejustcopiedtothehueuserwillbethenextstep.
+>su–hue
+
+5. Changingthemodeofthejarfilewejustcopiedtothehueuserwillbethenextstep.
 Currently we are “hue” user. Give rwx permissions using 777
 So do:
- sudo chmod 777 counter.jar
+
+> sudo chmod 777 counter.jar
+
 We can check all permission are granted using
- ls -l (all the 3 permissions should be -rwxrwxrwx)
-Setting up the Hadoop and Input files from the Web
-1- Use this link to access Horton from the browser ( http://127.0.0.1:8000/ )
-￼￼2- LoginashueusingpasswordHadoop
+
+> ls -l (all the 3 permissions should be -rwxrwxrwx)
+
+#Setting up the Hadoop and Input files from the Web
+1. Use this link to access Horton from the browser ( http://127.0.0.1:8000/ )
+￼￼2. LoginashueusingpasswordHadoop
 ￼
-3- GotoFileBrowserandselecttheNewbuttonandthenDirectory.Createa directory with a name InputFiles.
-￼4- Openthisnewlycreateddirectoryandcreatenewfilesliketest1.txtandtest2.txt
+3. GotoFileBrowserandselecttheNewbuttonandthenDirectory.Createa directory with a name InputFiles.
+￼4. Openthisnewlycreateddirectoryandcreatenewfilesliketest1.txtandtest2.txt
 ￼
-5- AddsometexttothesefilesusingtheEditFilemenuontherighthandsideand save the changes.
+5. AddsometexttothesefilesusingtheEditFilemenuontherighthandsideand save the changes.
+
 ￼We don‟t need to create an output file and directory; they will be automatically created when we run our program later from the Horton sandbox.
-Running the JAR from the virtual machine
+
+#Running the JAR from the virtual machine
 Now let‟s go back to the virtual machine. We left it after granting all rwx permissions for the counter.jar file inside the “hue” user.
 Now the final command for running the MapReduce program is the following: We are on this directory /usr/lib/hue
 We can check this using “pwd” (print working directory) command.
