@@ -197,7 +197,9 @@ The steps are as follows
 `echo "---------------------------------------------------"`
 
 5. Now save this file and change it’s mode to executable. 
+
 >chmod 777 mybatch
+
 6. Now run it as follows 
    
 >./mybatch
