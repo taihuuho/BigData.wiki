@@ -12,9 +12,9 @@ The version of the Hadoop inside the Horton can be checked by running this comma
 
 4. Make sure these jar files are available inside the Hadoop folder you downloaded.
 
-> ￼￼￼￼hadoop-common-*.jar
+> ￼￼￼￼`hadoop-common-*.jar`
 
-￼> hadoop-mapreduce-client-core-*.jar
+￼> `hadoop-mapreduce-client-core-*.jar`
 
 ￼> hadoop-mapreduce-client-jobclient-*.jar
 
