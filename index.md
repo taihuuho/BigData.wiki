@@ -166,10 +166,15 @@ We can see the status of the running jobs from the browser.
 
 Go to Job Browser and see the progress.
 
-Once the Jobs are completed the output can be checked from the output folder we provided while running the “hadoop jar” command; Go to File Browser and open this path /user/hue/OutputFiles
+Once the Jobs are completed the output can be checked from the output folder we provided while running the “hadoop jar” command; 
+
+Go to File Browser and open this path /user/hue/OutputFiles
+
 Checking Output of the MapReduce Jobs
 ￼￼
-We can also access the Horton Sandbox remotely using SSH. To do this download Putty or Secure Shell Client.
+We can also access the Horton Sandbox remotely using SSH. 
+To do this download Putty or Secure Shell Client.
+
 Use Host Name – localhost User Name – root
 Port – 2222 password – hadoop
 ￼
