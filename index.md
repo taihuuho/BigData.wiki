@@ -68,6 +68,7 @@ On the left side select “java compiler”, then choose 1.7
 In order to access files and jars available on our system from inside the virtual machine, we need to setup the shared folder in the Virtual Box.
 
 Put all the necessary jar files you might need from the inside of the virtual machine in this folder.
+
 Next, while the virtual machine(“MyFirstHadoop”) is powered off, go to settings > shared folder
 ￼Using the folder icon on the right edge add any folder (let’s say a folder named “sharedFolder” is available on your desktop). Select “auto mount ” from the check boxes.
 
