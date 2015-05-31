@@ -171,9 +171,13 @@ Also you can write a batch or a script for keeping all the command in one file a
 The steps are as follows
 1. Go to the Horton Sandbox command line 
 2. Change to a root user using
+
    >su – root
+
 3. Create a file lets mybatch
+
    >vi mybatch
+
 4. Add a list of commands that you have used earlier. For example #!/bin/bash
 
 `echo "---------------------------------------------------"`
