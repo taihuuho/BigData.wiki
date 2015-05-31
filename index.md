@@ -145,16 +145,20 @@ Now the jar named “counter.jar” is created inside the “sharedFolder” fol
 
 #Running the JAR from the virtual machine
 
-Now let‟s go back to the virtual machine. We left it after granting all rwx permissions for the counter.jar file inside the “hue” user.
+Now let's go back to the virtual machine. 
+We left it after granting all rwx permissions for the counter.jar file inside the "hue" user.
 
-Now the final command for running the MapReduce program is the following: We are on this directory /usr/lib/hue
+Now the final command for running the MapReduce program is the following:
+We are on this directory /usr/lib/hue
 
 We can check this using “pwd” (print working directory) command.
 
 > hadoop jar counter.jar /user/hue/InputFiles /user/hue/OutputFiles
 
 Remember, the InputFiles directory you created earlier is given as an input to this command and the output will be created automatically.
-These two paths are differnt “/usr/lib/hue” “/user/hue/InputFiles”. The first one on the linux in the virtualbox, the second one while accessing Horton from browser.
+
+These two paths are differnt “/usr/lib/hue” “/user/hue/InputFiles”. 
+The first one on the linux in the virtualbox, the second one while accessing Horton from browser.
 
 #Monitoring Progress and Output from the Web
 
